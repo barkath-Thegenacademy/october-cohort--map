@@ -17,10 +17,20 @@ const searchStatus = document.querySelector('#searchStatus');
 function searchableValues(member) {
   return [member.name, member.company, member.title, member.location].map(normalize);
 }
+function locationAliasMatches(member, query) {
+  const location = normalize(member.location);
+  if (query === 'california') {
+    return /california|san francisco bay area|los angeles metropolitan area/.test(location);
+  }
+  if (['united states', 'usa', 'us', 'u.s.'].includes(query)) {
+    return /united states|san francisco bay area|greater boston|greater chicago area|austin, texas metropolitan area|dallas-fort worth metroplex|washington dc-baltimore area|new york city metropolitan area|greater seattle area|los angeles metropolitan area/.test(location);
+  }
+  return false;
+}
 function matchesFor(query) {
   const q = normalize(query);
   if (!q) return members;
-  return members.filter((member) => searchableValues(member).some((value) => value.includes(q)));
+  return members.filter((member) => locationAliasMatches(member, q) || searchableValues(member).some((value) => value.includes(q)));
 }
 function mappedEntriesFor(hits) {
   const hitIds = new Set(hits.map((member) => member.id));
