@@ -11,12 +11,11 @@ const cluster = L.markerClusterGroup({
   disableClusteringAtZoom: 9,
   iconCreateFunction: (group) => {
     const count = group.getChildCount();
-    const mascot = mascotName(count);
     return L.divIcon({
-      className: `mascot-cluster ${mascot}`,
-      iconSize: [50, 76],
-      iconAnchor: [25, 70],
-      html: `<span class="mascot-art" aria-hidden="true"></span><b>${count}</b>`
+      className: 'mascot-cluster mascot-duo',
+      iconSize: [68, 76],
+      iconAnchor: [34, 70],
+      html: `<span class="mascot-art glo-art" aria-hidden="true"></span><span class="mascot-art lumi-art" aria-hidden="true"></span><b>${count}</b>`
     });
   }
 });
