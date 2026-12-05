@@ -10,13 +10,11 @@ const iconFor = () => L.divIcon({ className: 'member-marker', iconSize: [24, 34]
 
 let members = [];
 let markerEntries = [];
+let activeLocation = '';
 const search = document.querySelector('#place');
 const results = document.querySelector('#results');
 const searchStatus = document.querySelector('#searchStatus');
 
-function searchableValues(member) {
-  return [member.name, member.company, member.title, member.location].map(normalize);
-}
 function locationAliasMatches(member, query) {
   const location = normalize(member.location);
   if (query === 'california') {
@@ -27,10 +25,15 @@ function locationAliasMatches(member, query) {
   }
   return false;
 }
-function matchesFor(query) {
+function nameMatchesFor(query) {
   const q = normalize(query);
   if (!q) return members;
-  return members.filter((member) => locationAliasMatches(member, q) || searchableValues(member).some((value) => value.includes(q)));
+  return members.filter((member) => normalize(member.name).includes(q));
+}
+function locationMatchesFor(query) {
+  const q = normalize(query);
+  if (!q) return members;
+  return members.filter((member) => locationAliasMatches(member, q) || normalize(member.location) === q);
 }
 function mappedEntriesFor(hits) {
   const hitIds = new Set(hits.map((member) => member.id));
@@ -57,7 +60,8 @@ function openMember(member) {
 }
 function renderResults(query) {
   const trimmed = query.trim();
-  const hits = matchesFor(trimmed);
+  activeLocation = '';
+  const hits = nameMatchesFor(trimmed);
   const mappedCount = setVisibleMembers(hits, trimmed);
   if (!trimmed) {
     searchStatus.textContent = `${members.length} eligible members. ${markerEntries.length} verified locations mapped.`;
@@ -73,6 +77,37 @@ function renderResults(query) {
   results.classList.add('active');
 }
 
+function applyLocationFilter(query, label) {
+  activeLocation = query;
+  search.value = '';
+  const hits = locationMatchesFor(query);
+  const mappedCount = setVisibleMembers(hits, query);
+  searchStatus.textContent = query
+    ? `${hits.length} eligible members in ${label}. ${mappedCount} shown on the map.`
+    : `${members.length} eligible members. ${markerEntries.length} verified locations mapped.`;
+  results.classList.remove('active');
+  results.innerHTML = '';
+  document.querySelectorAll('.quick-filters button').forEach((button) => button.classList.toggle('active', button.dataset.query === query));
+}
+
+function buildLocationTags() {
+  const container = document.querySelector('.quick-filters');
+  const locations = [...new Set(members.filter((member) => member.geo && member.location !== 'Location not publicly available').map((member) => member.location))].sort((a, b) => a.localeCompare(b));
+  const tags = [
+    { query: '', label: 'United States view' },
+    { query: 'United States', label: 'United States' },
+    { query: 'California', label: 'California' },
+    ...locations.map((location) => ({ query: location, label: location }))
+  ];
+  const seen = new Set();
+  container.innerHTML = tags.filter((tag) => {
+    const key = normalize(tag.label);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).map((tag) => `<button type="button" data-query="${safe(tag.query)}">${safe(tag.label)}</button>`).join('');
+}
+
 search.addEventListener('input', (event) => renderResults(event.target.value));
 search.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') { search.value = ''; renderResults(''); search.focus(); }
@@ -80,8 +115,7 @@ search.addEventListener('keydown', (event) => {
 document.querySelector('.quick-filters').addEventListener('click', (event) => {
   const button = event.target.closest('[data-query]');
   if (!button) return;
-  search.value = button.dataset.query;
-  renderResults(search.value);
+  applyLocationFilter(button.dataset.query, button.textContent.trim());
 });
 results.addEventListener('click', (event) => {
   const button = event.target.closest('[data-id]');
@@ -98,6 +132,7 @@ fetch('./students.json').then((response) => response.json()).then((data) => {
     markerEntries.push({ member, marker });
   });
   map.addLayer(cluster);
+  buildLocationTags();
   renderResults('');
 }).catch(() => {
   searchStatus.textContent = 'The cohort map could not load.';

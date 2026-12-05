@@ -24,17 +24,14 @@
     <section class="intro" aria-labelledby="page-title">
       <div class="eyebrow">December 2026</div>
       <h1 id="page-title">Cohort map</h1>
-      <p>Find eligible cohort members by name, company, designation, or location.</p>
+      <p>Search by name, or use a location tag to filter the map.</p>
     </section>
     <section class="map-shell" aria-label="Interactive cohort map">
       <aside class="map-panel">
         <label for="place">Search eligible members</label>
-        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="place" type="search" autocomplete="off" placeholder="Name, company, designation, or location"></div>
-        <div class="quick-filters" aria-label="Quick location filters">
-          <button type="button" data-query="">United States view</button>
-          <button type="button" data-query="California">California</button>
-          <button type="button" data-query="United States">All U.S. members</button>
-        </div>
+        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="place" type="search" autocomplete="off" placeholder="Type a member name"></div>
+        <div class="location-label">Location tags</div>
+        <div class="quick-filters" aria-label="Location filters"></div>
         <p id="searchStatus" class="search-status" aria-live="polite">Loading cohort members…</p>
         <div id="results" class="results" role="listbox" aria-label="Search results"></div>
       </aside>
