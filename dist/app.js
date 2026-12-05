@@ -51,7 +51,8 @@ function openMember(member) {
 }
 function statusText(count, query) {
   const noun = count === 1 ? 'person' : 'people';
-  return query ? `${count} ${noun} found for “${query.trim()}”` : `${count} ${noun} on the map`;
+  const mapped = markerEntries.length;
+  return query ? `${count} ${noun} found for “${query.trim()}”` : `${members.length} cohort members · ${mapped} public locations mapped`;
 }
 function renderResults(query) {
   const hits = matchesFor(query);
@@ -64,7 +65,7 @@ function renderResults(query) {
     return;
   }
   results.innerHTML = hits.length
-    ? hits.map((member) => `<button class="result" role="option" data-id="${member.id}"><strong>${safe(member.name || 'Name not provided')}</strong><small>${safe(member.location)}</small></button>`).join('')
+    ? hits.map((member) => `<button class="result" role="option" data-id="${member.id}"><strong>${safe(member.name || 'Name not provided')}</strong><small>${safe([member.title, member.company, member.location].filter(Boolean).join(' · '))}</small></button>`).join('')
     : '<div class="result empty"><small>No matching people or locations</small></div>';
   results.classList.add('active');
 }
@@ -81,6 +82,7 @@ results.addEventListener('click', (event) => {
 fetch('./students.json').then((response) => response.json()).then((data) => {
   members = data;
   members.forEach((member, index) => {
+    if (!Number.isFinite(member.geo?.lat) || !Number.isFinite(member.geo?.lng)) return;
     const url = linkedIn(member.linkedin);
     const role = [member.title, member.company].filter(Boolean).join(' · ');
     const marker = L.marker([member.geo.lat, member.geo.lng], { icon: iconFor(index), title: member.name || 'Cohort member' });
