@@ -3,10 +3,35 @@ const map = L.map('map', { worldCopyJump: true, minZoom: 2, zoomControl: false }
 L.control.zoom({ position: 'bottomright' }).addTo(map);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
 
-const cluster = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 42, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 9 });
+const mascotName = (value) => Number(value) % 2 === 0 ? 'glo' : 'lumi';
+const cluster = L.markerClusterGroup({
+  showCoverageOnHover: false,
+  maxClusterRadius: 42,
+  spiderfyOnMaxZoom: true,
+  disableClusteringAtZoom: 9,
+  iconCreateFunction: (group) => {
+    const count = group.getChildCount();
+    const mascot = mascotName(count);
+    return L.divIcon({
+      className: `mascot-cluster ${mascot}`,
+      iconSize: [50, 76],
+      iconAnchor: [25, 70],
+      html: `<span class="mascot-art" aria-hidden="true"></span><b>${count}</b>`
+    });
+  }
+});
 const safe = (value = '') => String(value).replace(/[&<>'"]/g, (character) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' })[character]);
 const normalize = (value = '') => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-const iconFor = () => L.divIcon({ className: 'member-marker', iconSize: [24, 34], iconAnchor: [12, 34], popupAnchor: [0, -30], html: '<span aria-hidden="true"></span>' });
+const iconFor = (member) => {
+  const mascot = mascotName(member.id);
+  return L.divIcon({
+    className: `member-marker ${mascot}`,
+    iconSize: [42, 76],
+    iconAnchor: [21, 70],
+    popupAnchor: [0, -66],
+    html: '<span class="mascot-art" aria-hidden="true"></span>'
+  });
+};
 
 let members = [];
 let markerEntries = [];
@@ -127,7 +152,7 @@ fetch('./students.json').then((response) => response.json()).then((data) => {
   members.forEach((member) => {
     if (!Number.isFinite(member.geo?.lat) || !Number.isFinite(member.geo?.lng)) return;
     const role = [member.title, member.company].filter(Boolean).join(' at ');
-    const marker = L.marker([member.geo.lat, member.geo.lng], { icon: iconFor(), title: member.name || 'Cohort member' });
+    const marker = L.marker([member.geo.lat, member.geo.lng], { icon: iconFor(member), title: member.name || 'Cohort member' });
     marker.bindPopup(`<article class="profile"><h3>${safe(member.name)}</h3>${role ? `<p class="role">${safe(role)}</p>` : ''}<p class="place">${safe(member.location)}</p></article>`);
     markerEntries.push({ member, marker });
   });
