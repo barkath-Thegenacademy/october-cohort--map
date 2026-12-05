@@ -22,21 +22,19 @@
   </header>
   <main id="atlas">
     <section class="intro" aria-labelledby="page-title">
-      <div class="headline">
-        <h1 id="page-title">Hello,<br><em>December cohort members!</em></h1>
-        <p>Search the December 2026 cohort by name, designation, company, or location.</p>
-      </div>
-      <figure class="mascot">
-        <div class="mascot-crew" role="img" aria-label="Glo and Lumi, The Gen Academy mascots">
-          <div class="glo-sprite glo-standing" aria-hidden="true"></div>
-          <div class="glo-sprite lumi-standing" aria-hidden="true"></div>
-        </div>
-      </figure>
+      <div class="eyebrow">December 2026</div>
+      <h1 id="page-title">Cohort map</h1>
+      <p>Find eligible cohort members by name, company, designation, or location.</p>
     </section>
     <section class="map-shell" aria-label="Interactive cohort map">
       <aside class="map-panel">
-        <label for="place">Search cohort locations</label>
-        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="place" type="search" autocomplete="off" placeholder="Name, country, state, or city"></div>
+        <label for="place">Search eligible members</label>
+        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="place" type="search" autocomplete="off" placeholder="Name, company, designation, or location"></div>
+        <div class="quick-filters" aria-label="Quick location filters">
+          <button type="button" data-query="">United States view</button>
+          <button type="button" data-query="California">California</button>
+          <button type="button" data-query="United States">All U.S. members</button>
+        </div>
         <p id="searchStatus" class="search-status" aria-live="polite">Loading cohort members…</p>
         <div id="results" class="results" role="listbox" aria-label="Search results"></div>
       </aside>

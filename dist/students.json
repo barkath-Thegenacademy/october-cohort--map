@@ -4,18 +4,11 @@
     "name": "Anisha Ramakrishna Yarlapati",
     "company": "Adobe",
     "title": "Product Manager",
-    "linkedin": "https://www.linkedin.com/in/anisha-yarlapati/",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -23,78 +16,43 @@
     "name": "Sabrina Xie",
     "company": "Venmo",
     "title": "Sr DS",
-    "linkedin": "https://www.linkedin.com/in/sabrinaxieyujiaxie/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 3,
     "name": "Rukmani Gopalan",
     "company": "Meta",
     "title": "Group Technical Product Manager",
-    "linkedin": "https://www.linkedin.com/in/rukmanig/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 4,
     "name": "Ravi Turlapati",
     "company": "OCI",
     "title": "VP Product Management",
-    "linkedin": "linkedin.com/in/ravi-turlapatii",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 5,
     "name": "Shantanu Purwar",
     "company": "Benevity",
     "title": "Director of Engineering",
-    "linkedin": "https://www.linkedin.com/in/shantanu-purwar/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 6,
     "name": "Karan Vohra",
     "company": "Oracle",
     "title": "Sr. Director",
-    "linkedin": "https://www.linkedin.com/in/karan-vohra-9124371a",
     "location": "Austin, Texas, United States",
-    "submittedLocation": "Austin, Texas, United States",
     "geo": {
       "lat": 30.2649261,
-      "label": "Austin, Texas, United States",
-      "lng": -97.7474086
-    },
-    "search": {
-      "country": "United States",
-      "city": "Austin",
-      "state": "Texas"
+      "lng": -97.7474086,
+      "label": "Austin, Texas, United States"
     }
   },
   {
@@ -102,33 +60,19 @@
     "name": "Pratiksha  Reddy",
     "company": "Global Partners",
     "title": "Data Enginner",
-    "linkedin": "https://www.linkedin.com/in/pratiksha-reddy/",
     "location": "New York City Metropolitan Area",
-    "submittedLocation": "New York City Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "New York City Metropolitan Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 8,
     "name": "Sreeprasad Govindankutty",
     "company": "Reddit",
     "title": "senior software engineer",
-    "linkedin": "https://www.linkedin.com/in/sreeprasadatrit",
     "location": "Sunnyvale, California, United States",
-    "submittedLocation": "Sunnyvale, California, United States",
     "geo": {
       "lat": 37.3688301,
-      "label": "Sunnyvale, California, United States",
-      "lng": -122.036349
-    },
-    "search": {
-      "country": "United States",
-      "city": "Sunnyvale",
-      "state": "California"
+      "lng": -122.036349,
+      "label": "Sunnyvale, California, United States"
     }
   },
   {
@@ -136,33 +80,19 @@
     "name": "Divya Chintada",
     "company": "Hims and Hers",
     "title": "Senior Data Engineer",
-    "linkedin": "https://www.linkedin.com/in/divyachintada",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 10,
     "name": "Kanchan  Mohitey",
     "company": "EnterpriseDB",
     "title": "Senior Director",
-    "linkedin": "https://www.linkedin.com/in/kanchanmohitey/",
     "location": "Greater Boston",
-    "submittedLocation": "Greater Boston",
     "geo": {
       "lat": 42.1144879,
-      "label": "Greater Boston",
-      "lng": -71.0181728
-    },
-    "search": {
-      "country": null,
-      "city": "Greater Boston",
-      "state": null
+      "lng": -71.0181728,
+      "label": "Greater Boston"
     }
   },
   {
@@ -170,18 +100,11 @@
     "name": "Nidhi",
     "company": "Chewy",
     "title": "Product Leader",
-    "linkedin": "https://www.linkedin.com/in/nidhiarun/",
     "location": "United States",
-    "submittedLocation": "United States",
     "geo": {
       "lat": 39.7837304,
-      "label": "United States",
-      "lng": -100.445882
-    },
-    "search": {
-      "country": null,
-      "city": "United States",
-      "state": null
+      "lng": -100.445882,
+      "label": "United States"
     }
   },
   {
@@ -189,33 +112,19 @@
     "name": "Nora Ibrahimova",
     "company": "ComplyAdvantage",
     "title": "Senior Product Manager",
-    "linkedin": "https://uk.linkedin.com/in/nora-ibrahimova-43453a11",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 13,
     "name": "Lena",
     "company": "Stealth",
     "title": "Sr. Product Manager",
-    "linkedin": "www.linkedin.com/in/lenacor",
     "location": "United Kingdom",
-    "submittedLocation": "United Kingdom",
     "geo": {
       "lat": 54.7023545,
-      "label": "United Kingdom",
-      "lng": -3.2765753
-    },
-    "search": {
-      "country": null,
-      "city": "United Kingdom",
-      "state": null
+      "lng": -3.2765753,
+      "label": "United Kingdom"
     }
   },
   {
@@ -223,18 +132,11 @@
     "name": "Rahul Painuly",
     "company": "Analog Devices",
     "title": "Senior Data Engineer",
-    "linkedin": "https://www.linkedin.com/in/rahul-painuly?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "San Jose, California, United States",
-    "submittedLocation": "San Jose, California, United States",
     "geo": {
       "lat": 37.3361663,
-      "label": "San Jose, California, United States",
-      "lng": -121.890591
-    },
-    "search": {
-      "country": "United States",
-      "city": "San Jose",
-      "state": "California"
+      "lng": -121.890591,
+      "label": "San Jose, California, United States"
     }
   },
   {
@@ -242,33 +144,19 @@
     "name": "Narmada Subramanian",
     "company": "Anonymous Health",
     "title": "Conversational AI Designer",
-    "linkedin": "https://www.linkedin.com/in/narmada-subramanian/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 16,
     "name": "Ronak Savla",
     "company": "Interactive Pty Ltd",
     "title": "Senior Product Manager",
-    "linkedin": "https://www.linkedin.com/in/ronak-savla-b25a238?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Sydney, New South Wales, Australia",
-    "submittedLocation": "Sydney, New South Wales, Australia",
     "geo": {
       "lat": -33.8698439,
-      "label": "Sydney, New South Wales, Australia",
-      "lng": 151.2082848
-    },
-    "search": {
-      "country": "Australia",
-      "city": "Sydney",
-      "state": "New South Wales"
+      "lng": 151.2082848,
+      "label": "Sydney, New South Wales, Australia"
     }
   },
   {
@@ -276,48 +164,27 @@
     "name": "Emily Carlisle",
     "company": "Microsoft",
     "title": "Senior Sales Director",
-    "linkedin": "https://www.linkedin.com/in/emilycarlisle/",
     "location": "Greater Chicago Area",
-    "submittedLocation": "Greater Chicago Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Greater Chicago Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 18,
     "name": "Aswath Harish Jayaprakash",
     "company": "-",
     "title": "-",
-    "linkedin": "https://www.linkedin.com/in/aswath-harish/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 19,
     "name": "Nagendra",
     "company": "WellsFargo",
     "title": "Technical Program Manager",
-    "linkedin": "https://www.linkedin.com/in/nagendrabatta/",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -325,18 +192,11 @@
     "name": "Jayprakash Appayya",
     "company": "Bank of America",
     "title": "VP, Technology",
-    "linkedin": "Jay",
     "location": "Santa Clara, California, United States",
-    "submittedLocation": "Santa Clara, California, United States",
     "geo": {
       "lat": 37.2333253,
-      "label": "Santa Clara, California, United States",
-      "lng": -121.6846349
-    },
-    "search": {
-      "country": "United States",
-      "city": "Santa Clara",
-      "state": "California"
+      "lng": -121.6846349,
+      "label": "Santa Clara, California, United States"
     }
   },
   {
@@ -344,108 +204,59 @@
     "name": "Andrew Chang",
     "company": "New York Life",
     "title": "Product Manager",
-    "linkedin": "Insert www.linkedin.com/in/andrewchang189.",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 22,
     "name": "Swaminathan Subramanian",
     "company": "SquareTrade",
     "title": "Product Manager",
-    "linkedin": "www.linkedin.com/in/sswamin",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 23,
     "name": "Christine M. Simpson",
     "company": "Federal Energy Regulatory Commission",
     "title": "IT Specialist (Infosec)",
-    "linkedin": "https://www.linkedin.com/in/christine-m-s-80a9506/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 24,
     "name": "Gagandeep Kaur",
     "company": "HIG",
     "title": "Sr Scrum Master / Release Manager",
-    "linkedin": "https://www.linkedin.com/in/gagan-kaur-pmp-908aa915?utm_source=share_via&utm_content=profile&utm_medium=member_ios https://www.linkedin.com/in/gagan-kaur-pmp-908aa915?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 25,
     "name": "Antony Dhanaraj",
     "company": "The Wine Group",
     "title": "Senior Director, Supply Chain",
-    "linkedin": "https://www.linkedin.com/in/antony-anbuselvam-1031905/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 26,
     "name": "Ajay Mohandasan",
     "company": "Deloitte",
     "title": "Technology Architect",
-    "linkedin": "linkedin.com/in/ajaymohandasan",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 27,
     "name": "Shiny",
     "company": "Financial",
     "title": "Staff Engineer",
-    "linkedin": "xxx",
     "location": "London Area, United Kingdom",
-    "submittedLocation": "London Area, United Kingdom",
     "geo": {
       "lat": 53.8081109,
-      "label": "London Area, United Kingdom",
-      "lng": -1.5403281
-    },
-    "search": {
-      "country": "United Kingdom",
-      "city": "London Area",
-      "state": null
+      "lng": -1.5403281,
+      "label": "London Area, United Kingdom"
     }
   },
   {
@@ -453,33 +264,19 @@
     "name": "UDDEISHYA KUMAR",
     "company": "Caterpillar",
     "title": "Data Analyst",
-    "linkedin": "https://www.linkedin.com/in/uddeishya-kumar-130283253/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 29,
     "name": "Mayank Dedhia",
     "company": "Aon",
     "title": "System Architect",
-    "linkedin": "https://www.linkedin.com/in/mayankdedhia",
     "location": "Mumbai, Maharashtra, India",
-    "submittedLocation": "Mumbai, Maharashtra, India",
     "geo": {
       "lat": 19.054999,
-      "label": "Mumbai, Maharashtra, India",
-      "lng": 72.8692035
-    },
-    "search": {
-      "country": "India",
-      "city": "Mumbai",
-      "state": "Maharashtra"
+      "lng": 72.8692035,
+      "label": "Mumbai, Maharashtra, India"
     }
   },
   {
@@ -487,183 +284,99 @@
     "name": "Aruna bisht",
     "company": "Jacobs",
     "title": "AI Engineer",
-    "linkedin": "https://www.linkedin.com/notifications/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 31,
     "name": "Saiketh Reddy Rakulapally",
     "company": "Suntory Global Spirits",
     "title": "Architect - S&OP Solutions",
-    "linkedin": "https://www.linkedin.com/in/saiketh-rakulapally?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 32,
     "name": "satya teja muddada",
     "company": "IBM",
     "title": "Hybrid cloud architect",
-    "linkedin": "https://www.linkedin.com/in/teja-muddada-63803a45/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 33,
     "name": "Bala Venkata Ganesh Pavankumar Allagadda",
     "company": "Company not provided",
     "title": "Designation not publicly available",
-    "linkedin": "",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 34,
     "name": "Ragini Ramalingam",
     "company": "Independent",
     "title": "Enterprise Security Leader",
-    "linkedin": "https://www.linkedin.com/in/ragini-ramalingam/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 35,
     "name": "Madhavi Duggasani",
     "company": "D&B",
     "title": "Sr. Director of Product development",
-    "linkedin": "LinkedIn com/madhaviduggasani",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 36,
     "name": "Sravan Kumar Golla",
     "company": "Nexus IT Inc",
     "title": "Senior Full Stack Developer",
-    "linkedin": "https://www.linkedin.com/in/sravan-kumar-golla-0583a3145?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 37,
     "name": "Kanthi Vankamamidi",
     "company": "Independent",
     "title": "DA/DE/DS",
-    "linkedin": "www.linkedin.com/in/kv-analytics",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 38,
     "name": "Leena Rajendran",
     "company": "Blue Chip Talent",
     "title": "Senior Programmer Analyst",
-    "linkedin": "https://www.linkedin.com/in/leenarajendran",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 39,
     "name": "Vijai A Chanemougananda",
     "company": "Stratavision",
     "title": "Program Manager",
-    "linkedin": "linkedin.com/in/040506",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 40,
     "name": "Ajit Gadad",
     "company": "Panasonic India Private Limited",
     "title": "Senior Technical Lead",
-    "linkedin": "https://www.linkedin.com/in/ajit-gadad-43235054?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 41,
     "name": "Mohammed Suheil",
     "company": "Deloitte",
     "title": "Manager - Technology Consulting",
-    "linkedin": "https://www.linkedin.com/in/mohammed-suheil/",
     "location": "الإمارات العربية المتحدة",
-    "submittedLocation": "الإمارات العربية المتحدة",
     "geo": {
       "lat": 24.0002488,
-      "label": "الإمارات العربية المتحدة",
-      "lng": 53.9994829
-    },
-    "search": {
-      "country": null,
-      "city": "الإمارات العربية المتحدة",
-      "state": null
+      "lng": 53.9994829,
+      "label": "الإمارات العربية المتحدة"
     }
   },
   {
@@ -671,78 +384,43 @@
     "name": "Sunil Rathi",
     "company": "Company not provided",
     "title": "Engineer Manager",
-    "linkedin": "",
     "location": "Austin, Texas Metropolitan Area",
-    "submittedLocation": "Austin, Texas Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": "Texas Metropolitan Area",
-      "city": "Austin",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 43,
     "name": "Manoj Jacob",
     "company": "FinTech",
     "title": "Soultion Architect",
-    "linkedin": "https://www.linkedin.com/in/manoj-jacob-4a9771112/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 44,
     "name": "Arun Krishnan",
     "company": "Globallogic India put ltd",
     "title": "Director Engineering",
-    "linkedin": "https://www.linkedin.com/in/arun-krishnan-41962612",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 45,
     "name": "Badri N Mohanty",
     "company": "Self",
     "title": "Software Professionals",
-    "linkedin": "https://www.linkedin.com/in/badri-narayan-mohanty-450b6b8",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 46,
     "name": "Hari",
     "company": "IT Service Provider",
     "title": "Consultant",
-    "linkedin": "N/a",
     "location": "Greater Hyderabad Area",
-    "submittedLocation": "Greater Hyderabad Area",
     "geo": {
       "lat": 17.4334996,
-      "label": "Greater Hyderabad Area",
-      "lng": 78.5664247
-    },
-    "search": {
-      "country": null,
-      "city": "Greater Hyderabad Area",
-      "state": null
+      "lng": 78.5664247,
+      "label": "Greater Hyderabad Area"
     }
   },
   {
@@ -750,18 +428,11 @@
     "name": "Kazi Islam",
     "company": "Capital One",
     "title": "Designation not publicly available",
-    "linkedin": "",
     "location": "Brooklyn, New York, United States",
-    "submittedLocation": "Brooklyn, New York, United States",
     "geo": {
       "lat": 40.6526006,
-      "label": "Brooklyn, New York, United States",
-      "lng": -73.9497211
-    },
-    "search": {
-      "country": "United States",
-      "city": "Brooklyn",
-      "state": "New York"
+      "lng": -73.9497211,
+      "label": "Brooklyn, New York, United States"
     }
   },
   {
@@ -769,48 +440,27 @@
     "name": "Neti Sheth",
     "company": "Samsung",
     "title": "Senior Data Scientist",
-    "linkedin": "https://www.linkedin.com/in/netisheth/",
     "location": "Dallas-Fort Worth Metroplex",
-    "submittedLocation": "Dallas-Fort Worth Metroplex",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Dallas-Fort Worth Metroplex",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 49,
     "name": "Pratik Desai",
     "company": "Aircall",
     "title": "Senior Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/pratik-desai-p",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 50,
     "name": "Veena",
     "company": "Company not provided",
     "title": "Designation not publicly available",
-    "linkedin": "",
     "location": "Chennai, Tamil Nadu, India",
-    "submittedLocation": "Chennai, Tamil Nadu, India",
     "geo": {
       "lat": 13.0800915,
-      "label": "Chennai, Tamil Nadu, India",
-      "lng": 80.2807978
-    },
-    "search": {
-      "country": "India",
-      "city": "Chennai",
-      "state": "Tamil Nadu"
+      "lng": 80.2807978,
+      "label": "Chennai, Tamil Nadu, India"
     }
   },
   {
@@ -818,63 +468,35 @@
     "name": "Satheesh Uppalapati",
     "company": "HCSC",
     "title": "Lead Infrastructure Engineer  - Container Platforms (OpenShift & Kubernetes)",
-    "linkedin": "linkedin.com/in/suppalapati1",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 52,
     "name": "Pradnya",
     "company": "ASAPTech",
     "title": "Sr Business Analyst",
-    "linkedin": "https://www.linkedin.com/in/pradnyamarkale",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 53,
     "name": "Pramod Nagaraja Rao",
     "company": "VOYA India",
     "title": "Engineering Lead",
-    "linkedin": "https://www.linkedin.com/in/pramod-rao-a52163447?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 54,
     "name": "SANTOSH ANGADI",
     "company": "IBM",
     "title": "Software Security Architect, Lead SRE, Technical Delivery",
-    "linkedin": "https://www.linkedin.com/in/santoshangadi/",
     "location": "Littleton, Massachusetts, United States",
-    "submittedLocation": "Littleton, Massachusetts, United States",
     "geo": {
       "lat": 42.5375917,
-      "label": "Littleton, Massachusetts, United States",
-      "lng": -71.5120096
-    },
-    "search": {
-      "country": "United States",
-      "city": "Littleton",
-      "state": "Massachusetts"
+      "lng": -71.5120096,
+      "label": "Littleton, Massachusetts, United States"
     }
   },
   {
@@ -882,18 +504,11 @@
     "name": "Victoria Gracia",
     "company": "Other",
     "title": "Other",
-    "linkedin": "None",
     "location": "New York, New York, United States",
-    "submittedLocation": "New York, New York, United States",
     "geo": {
       "lat": 40.7127281,
-      "label": "New York, New York, United States",
-      "lng": -74.0060152
-    },
-    "search": {
-      "country": "United States",
-      "city": "New York",
-      "state": "New York"
+      "lng": -74.0060152,
+      "label": "New York, New York, United States"
     }
   },
   {
@@ -901,18 +516,11 @@
     "name": "Karthik Rajpurohit",
     "company": "Target",
     "title": "Sr Director Operations Research",
-    "linkedin": "https://www.linkedin.com/in/karthik-rajpurohit/",
     "location": "Minneapolis, Minnesota, United States",
-    "submittedLocation": "Minneapolis, Minnesota, United States",
     "geo": {
       "lat": 44.9772995,
-      "label": "Minneapolis, Minnesota, United States",
-      "lng": -93.2654692
-    },
-    "search": {
-      "country": "United States",
-      "city": "Minneapolis",
-      "state": "Minnesota"
+      "lng": -93.2654692,
+      "label": "Minneapolis, Minnesota, United States"
     }
   },
   {
@@ -920,18 +528,11 @@
     "name": "Manish Gupta",
     "company": "State Street",
     "title": "VP Office of Architecture",
-    "linkedin": "https://www.linkedin.com/in/manish-gupta-ned",
     "location": "London, England, United Kingdom",
-    "submittedLocation": "London, England, United Kingdom",
     "geo": {
       "lat": 51.5074456,
-      "label": "London, England, United Kingdom",
-      "lng": -0.1277653
-    },
-    "search": {
-      "country": "United Kingdom",
-      "city": "London",
-      "state": "England"
+      "lng": -0.1277653,
+      "label": "London, England, United Kingdom"
     }
   },
   {
@@ -939,78 +540,43 @@
     "name": "Dharanidhar Bapathu",
     "company": "Global Payments Inc.",
     "title": "Senior Devops Engineer",
-    "linkedin": "https://www.linkedin.com/in/dharanidhar-bapathu-ab7938148/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3Bsf%2FFUFmIQouwJloMyhB6%2FQ%3D%3D",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 59,
     "name": "Satheeshkumar",
     "company": "scb",
     "title": "Senior Manager",
-    "linkedin": "https://www.linkedin.com/in/satheesh-kumar-54966228/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 60,
     "name": "Manojkumar S",
     "company": "Technospace InsureTech",
     "title": "DIRECTOR OF SOFTWARE ENGINEERING",
-    "linkedin": "https://www.linkedin.com/feed/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 61,
     "name": "jigisha M shah",
     "company": "Company not provided",
     "title": "Designation not publicly available",
-    "linkedin": "",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 62,
     "name": "Palwinder Kaur",
     "company": "The Original PC Doctor, Melbourne",
     "title": "Software Engineer",
-    "linkedin": "www.linkedin.com/in/palwinder-kaur-dotnet",
     "location": "Greater Melbourne Area",
-    "submittedLocation": "Greater Melbourne Area",
     "geo": {
       "lat": -37.9748492,
-      "label": "Greater Melbourne Area",
-      "lng": 145.2317881
-    },
-    "search": {
-      "country": null,
-      "city": "Greater Melbourne Area",
-      "state": null
+      "lng": 145.2317881,
+      "label": "Greater Melbourne Area"
     }
   },
   {
@@ -1018,78 +584,43 @@
     "name": "Prateek Bandi",
     "company": "University of Florida",
     "title": "Full Time Student",
-    "linkedin": "www.linkedin.com/in/prateek-bandi",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 64,
     "name": "Swayam Prakash Vemuri",
     "company": "Wipro Technologies",
     "title": "Delivery Manager",
-    "linkedin": "www.linkedin.com/in/swayamprakash-vemuri-748a2724",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 65,
     "name": "Neel Mudumbai",
     "company": "Deloitte",
     "title": "Leader",
-    "linkedin": "https://www.linkedin.com/in/neelmudumbai/",
     "location": "Washington DC-Baltimore Area",
-    "submittedLocation": "Washington DC-Baltimore Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Washington DC-Baltimore Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 66,
     "name": "Shashi Kiran Tirumala",
     "company": "N.A",
     "title": "LEAD DevOps",
-    "linkedin": "https://www.linkedin.com/in/skt2264",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 67,
     "name": "Saurabh Verma",
     "company": "Johnson & Johnson",
     "title": "Director Supply Chain Planning Excellence",
-    "linkedin": "https://www.linkedin.com/in/saurabh-verma-17122b13/",
     "location": "Zug, Zug, Schweiz",
-    "submittedLocation": "Zug, Zug, Schweiz",
     "geo": {
       "lat": 47.1679898,
-      "label": "Zug, Zug, Schweiz",
-      "lng": 8.5173652
-    },
-    "search": {
-      "country": "Schweiz",
-      "city": "Zug",
-      "state": "Zug"
+      "lng": 8.5173652,
+      "label": "Zug, Zug, Schweiz"
     }
   },
   {
@@ -1097,48 +628,27 @@
     "name": "Uma Prasanna Athikala",
     "company": "ADP (contract)",
     "title": "Full stack engineer junior",
-    "linkedin": "https://www.linkedin.com/in/umaathikala/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 69,
     "name": "Harshavardhan reddy sunkireddy",
     "company": "Lexisnexis",
     "title": "Principal Machine Learning Engineer -1",
-    "linkedin": "https://www.linkedin.com/in/harshavardhanreddy2",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 70,
     "name": "Narasimha Peta",
     "company": "Celersoft",
     "title": ".Net Fullstack Developer",
-    "linkedin": "www.linkedin.com/in/narasimha-peta",
     "location": "Houston, Texas, United States",
-    "submittedLocation": "Houston, Texas, United States",
     "geo": {
       "lat": 29.7589382,
-      "label": "Houston, Texas, United States",
-      "lng": -95.3676974
-    },
-    "search": {
-      "country": "United States",
-      "city": "Houston",
-      "state": "Texas"
+      "lng": -95.3676974,
+      "label": "Houston, Texas, United States"
     }
   },
   {
@@ -1146,18 +656,11 @@
     "name": "Pandiyaraj Selvaraj",
     "company": "PayPal",
     "title": "Sr Staff Software engineer",
-    "linkedin": "https://www.linkedin.com/in/pandiyaraj-selvaraj-53136727/",
     "location": "Singapore, Singapore",
-    "submittedLocation": "Singapore, Singapore",
     "geo": {
       "lat": 1.2899175,
-      "label": "Singapore, Singapore",
-      "lng": 103.8519072
-    },
-    "search": {
-      "country": "Singapore",
-      "city": "Singapore",
-      "state": null
+      "lng": 103.8519072,
+      "label": "Singapore, Singapore"
     }
   },
   {
@@ -1165,108 +668,59 @@
     "name": "Nidhie Bharti Samuchiwal",
     "company": "ThinnkAI",
     "title": "CEO Data & AI Enablement",
-    "linkedin": "linkedin.com/in/nidhie-bharti-samuchiwal-a71792a",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 73,
     "name": "Anshul Tribhuvan Agnihotri",
     "company": "American Express",
     "title": "Senior Product Manager",
-    "linkedin": "www.linkedin.com/in/anshul-agnihotri-0953105",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 74,
     "name": "Sushma Jayakumara",
     "company": "53 Bank",
     "title": "Lead engineer",
-    "linkedin": "https://www.linkedin.com/in/sushma-jayakumara-a5549733?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 75,
     "name": "Sanket H Raval",
     "company": "CVS Health",
     "title": "Lead Director",
-    "linkedin": "https://www.linkedin.com/in/sanket-r-74580b13/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 76,
     "name": "Vipin Prabhakaran",
     "company": "IBM",
     "title": "DevOps Engineer",
-    "linkedin": "https://www.linkedin.com/in/vipinps",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 77,
     "name": "Krishna Bhoutika",
     "company": "Self Employed",
     "title": "SR. DIRECTOR IT",
-    "linkedin": "https://www.linkedin.com/in/krisbhoutika/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 78,
     "name": "Ananthakrishnan K",
     "company": "Oracle",
     "title": "Director Product Management",
-    "linkedin": "https://www.linkedin.com/in/kananthakrishnan/",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -1274,48 +728,27 @@
     "name": "Meghana Jadav",
     "company": "AGCO Corporation",
     "title": "Product Manager",
-    "linkedin": "linkedin.com/in/meghanajadav",
     "location": "Atlanta Metropolitan Area",
-    "submittedLocation": "Atlanta Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Atlanta Metropolitan Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 80,
     "name": "Amol Sakhare",
     "company": "Orion innovation",
     "title": "Sr. Software Solutions Architect",
-    "linkedin": "https://www.linkedin.com/in/amol-sakhare-89123611",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 81,
     "name": "Janani Anand",
     "company": "HP Inc.",
     "title": "Technical Program Manager",
-    "linkedin": "https://www.linkedin.com/in/janani-anand/",
     "location": "Spring, Texas, United States",
-    "submittedLocation": "Spring, Texas, United States",
     "geo": {
       "lat": 30.070979,
-      "label": "Spring, Texas, United States",
-      "lng": -95.4013419
-    },
-    "search": {
-      "country": "United States",
-      "city": "Spring",
-      "state": "Texas"
+      "lng": -95.4013419,
+      "label": "Spring, Texas, United States"
     }
   },
   {
@@ -1323,48 +756,27 @@
     "name": "Pritam B Oswal",
     "company": "Prudential",
     "title": "Technical Delivery Lead",
-    "linkedin": "www.linkedin.com/in/pritamoswal",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 83,
     "name": "KARTHIKEYAN ARULJOTHI",
     "company": "Wipro",
     "title": "Techno Functional consultant",
-    "linkedin": "www.linkedin.com/in/karthikeyan-aruljothi",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 84,
     "name": "Rashmi Hadimani",
     "company": "Mobile Health Consumer",
     "title": "Senior Test Automation Engineer",
-    "linkedin": "https://www.linkedin.com/in/rashmi-hadimani-98775696/",
     "location": "Fremont, California, United States",
-    "submittedLocation": "Fremont, California, United States",
     "geo": {
       "lat": 37.5482697,
-      "label": "Fremont, California, United States",
-      "lng": -121.988571
-    },
-    "search": {
-      "country": "United States",
-      "city": "Fremont",
-      "state": "California"
+      "lng": -121.988571,
+      "label": "Fremont, California, United States"
     }
   },
   {
@@ -1372,48 +784,27 @@
     "name": "Harshitha Arava",
     "company": "Secure Passage",
     "title": "AI Software Engineer",
-    "linkedin": "www.linkedin.com/in/harshithaarava",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 86,
     "name": "Mithun Aditya Muruganandam",
     "company": "Google",
     "title": "Network Engineer",
-    "linkedin": "https://www.linkedin.com/in/mmithunaditya/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 87,
     "name": "Saurabh Gaikwad",
     "company": "GE Healthcare",
     "title": "Engineering Manager",
-    "linkedin": "https://www.linkedin.com/in/saurabhgaikwad07/",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -1421,18 +812,11 @@
     "name": "Mahesh Kadam",
     "company": "Amazon",
     "title": "Data Engineering Manager III",
-    "linkedin": "https://www.linkedin.com/in/mahesh-kadam-3b402167",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -1440,18 +824,11 @@
     "name": "Sandhya Sampath",
     "company": "Company not provided",
     "title": "Product Manager",
-    "linkedin": "https://www.linkedin.com/in/sandhya-sampath-48b277192/",
     "location": "India",
-    "submittedLocation": "India",
     "geo": {
       "lat": 22.3511148,
-      "label": "India",
-      "lng": 78.6677428
-    },
-    "search": {
-      "country": null,
-      "city": "India",
-      "state": null
+      "lng": 78.6677428,
+      "label": "India"
     }
   },
   {
@@ -1459,63 +836,35 @@
     "name": "Kranthi Nugur",
     "company": "Cloud Transform Pty Ltd",
     "title": "Technical Program Director",
-    "linkedin": "www.linkedin.com/in/kranthinugur",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 91,
     "name": "Abhilash Radhakrishnan",
     "company": "Snowflake",
     "title": "Staff Security Engineer",
-    "linkedin": "LinkedIn.com/abhilash-r",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 92,
     "name": "VIKAS KRISHNA KALLALATHIL KONNATH",
     "company": "Oracle",
     "title": "Director, Site Reliability Engineering",
-    "linkedin": "https://www.linkedin.com/in/vikas-krishna-7149a919/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 93,
     "name": "Keven Wiesenhof-Velasquez",
     "company": "NA",
     "title": "Web Lead",
-    "linkedin": ".",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -1523,18 +872,11 @@
     "name": "Akanksha Joshi",
     "company": "Microsoft",
     "title": "Senior Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/joshiakanksha",
     "location": "Mountain View, California, United States",
-    "submittedLocation": "Mountain View, California, United States",
     "geo": {
       "lat": 37.3893889,
-      "label": "Mountain View, California, United States",
-      "lng": -122.0832101
-    },
-    "search": {
-      "country": "United States",
-      "city": "Mountain View",
-      "state": "California"
+      "lng": -122.0832101,
+      "label": "Mountain View, California, United States"
     }
   },
   {
@@ -1542,33 +884,19 @@
     "name": "Ganesh Vineith Arcot",
     "company": "HighRadius",
     "title": "Senior Solutions Engineer",
-    "linkedin": "www.linkedin.com/in/vineithganesh",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 96,
     "name": "Sushma Abburi",
     "company": "Kindercare",
     "title": "Sr. Automation and Quality Assurance Engineer",
-    "linkedin": "https://www.linkedin.com/in/sushma-abburi/",
     "location": "Portland, Oregon, United States",
-    "submittedLocation": "Portland, Oregon, United States",
     "geo": {
       "lat": 45.5202471,
-      "label": "Portland, Oregon, United States",
-      "lng": -122.674194
-    },
-    "search": {
-      "country": "United States",
-      "city": "Portland",
-      "state": "Oregon"
+      "lng": -122.674194,
+      "label": "Portland, Oregon, United States"
     }
   },
   {
@@ -1576,63 +904,35 @@
     "name": "Mahalakshmi Sundararajan",
     "company": "Microsoft",
     "title": "CSA",
-    "linkedin": "https://www.linkedin.com/in/mahalakshmi-sundararajan-5b013b16/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 98,
     "name": "Sadhanah Pidugu",
     "company": "Mphasis Corporation",
     "title": "IT Project Manager",
-    "linkedin": "https://www.linkedin.com/in/sadhanahpidugu",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 99,
     "name": "Dilpreet Kaur Sandhu",
     "company": "Illumina",
     "title": "Lead Software Developer",
-    "linkedin": "https://www.linkedin.com/in/dilpreet-sandhu-4746a351",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 100,
     "name": "Radhika",
     "company": "Consultant",
     "title": "Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/radhika-nair-4a979710?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Mumbai, Maharashtra, India",
-    "submittedLocation": "Mumbai, Maharashtra, India",
     "geo": {
       "lat": 19.054999,
-      "label": "Mumbai, Maharashtra, India",
-      "lng": 72.8692035
-    },
-    "search": {
-      "country": "India",
-      "city": "Mumbai",
-      "state": "Maharashtra"
+      "lng": 72.8692035,
+      "label": "Mumbai, Maharashtra, India"
     }
   },
   {
@@ -1640,18 +940,11 @@
     "name": "NAGA VENKATA BALA KRISHNA YEPUGANTI",
     "company": "JPMorgan Chase",
     "title": "Sr Manager of Software Engineering",
-    "linkedin": "https://www.linkedin.com/in/naga-venkata-bala-krishna-yepuganti-a7676a87",
     "location": "Middletown, Delaware, United States",
-    "submittedLocation": "Middletown, Delaware, United States",
     "geo": {
       "lat": 39.4497639,
-      "label": "Middletown, Delaware, United States",
-      "lng": -75.7166345
-    },
-    "search": {
-      "country": "United States",
-      "city": "Middletown",
-      "state": "Delaware"
+      "lng": -75.7166345,
+      "label": "Middletown, Delaware, United States"
     }
   },
   {
@@ -1659,33 +952,19 @@
     "name": "Sandeep Kotrika",
     "company": "Lereta",
     "title": "Lead Software Engineer",
-    "linkedin": "www.linkedin.com/in/sandeep-kotrika",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 103,
     "name": "Tejal Taralekar",
     "company": "Oracle",
     "title": "Senior Software Developer",
-    "linkedin": "https://www.linkedin.com/in/tejal-taralekar",
     "location": "Syracuse, New York, United States",
-    "submittedLocation": "Syracuse, New York, United States",
     "geo": {
       "lat": 43.0481221,
-      "label": "Syracuse, New York, United States",
-      "lng": -76.1474244
-    },
-    "search": {
-      "country": "United States",
-      "city": "Syracuse",
-      "state": "New York"
+      "lng": -76.1474244,
+      "label": "Syracuse, New York, United States"
     }
   },
   {
@@ -1693,18 +972,11 @@
     "name": "jayaprakash ammu",
     "company": "Walmart",
     "title": "Sr Manager",
-    "linkedin": "https://quickshare.samsungcloud.com/akBWBJ4egWpJ",
     "location": "Santa Clara, California, United States",
-    "submittedLocation": "Santa Clara, California, United States",
     "geo": {
       "lat": 37.2333253,
-      "label": "Santa Clara, California, United States",
-      "lng": -121.6846349
-    },
-    "search": {
-      "country": "United States",
-      "city": "Santa Clara",
-      "state": "California"
+      "lng": -121.6846349,
+      "label": "Santa Clara, California, United States"
     }
   },
   {
@@ -1712,18 +984,11 @@
     "name": "Pavel Musthafa",
     "company": "Bosch",
     "title": "Project Manager",
-    "linkedin": "http://linkedin.com/in/pavelmusthafa",
     "location": "Deutschland",
-    "submittedLocation": "Deutschland",
     "geo": {
       "lat": 51.1638175,
-      "label": "Deutschland",
-      "lng": 10.4478313
-    },
-    "search": {
-      "country": null,
-      "city": "Deutschland",
-      "state": null
+      "lng": 10.4478313,
+      "label": "Deutschland"
     }
   },
   {
@@ -1731,48 +996,27 @@
     "name": "Karthik Bourisetty",
     "company": "JP Morgan Chase",
     "title": "Lead Site Reliability Engineer",
-    "linkedin": "karthik-bourisetty",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 107,
     "name": "Pavan Kumar Boggavarapu",
     "company": "Unemployed",
     "title": "Lead Technical Product Manager",
-    "linkedin": "https://www.linkedin.com/in/pavan-kumar-boggavarapu-mba-m-s-147329111/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 108,
     "name": "Jahnvi Vyas",
     "company": "Company not provided",
     "title": "Designation not publicly available",
-    "linkedin": "",
     "location": "Ahmedabad, Gujarat, India",
-    "submittedLocation": "Ahmedabad, Gujarat, India",
     "geo": {
       "lat": 23.0215374,
-      "label": "Ahmedabad, Gujarat, India",
-      "lng": 72.5800568
-    },
-    "search": {
-      "country": "India",
-      "city": "Ahmedabad",
-      "state": "Gujarat"
+      "lng": 72.5800568,
+      "label": "Ahmedabad, Gujarat, India"
     }
   },
   {
@@ -1780,33 +1024,19 @@
     "name": "Laxman Vemula",
     "company": "Veriyas",
     "title": "Sr Frontend developer",
-    "linkedin": "https://www.linkedin.com/in/laxman-vemula-45710a77",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 110,
     "name": "Swapneel Mudholkar",
     "company": "Deloitte",
     "title": "Director",
-    "linkedin": "www.linkedin.com/in/swapneelmudholkar",
     "location": "Australia",
-    "submittedLocation": "Australia",
     "geo": {
       "lat": -24.7761086,
-      "label": "Australia",
-      "lng": 134.755
-    },
-    "search": {
-      "country": null,
-      "city": "Australia",
-      "state": null
+      "lng": 134.755,
+      "label": "Australia"
     }
   },
   {
@@ -1814,48 +1044,27 @@
     "name": "Lokesh Subramanian",
     "company": "N/A",
     "title": "Software Engineering Leader",
-    "linkedin": "https://www.linkedin.com/in/lokesh-s-077796190/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 112,
     "name": "Yuritzi",
     "company": "-",
     "title": "Principal Business Solutions",
-    "linkedin": "https://www.linkedin.com/in/yuritzivargas",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 113,
     "name": "nandhaa balasubramaniam",
     "company": "KKC Transports Private Limited",
     "title": "Director",
-    "linkedin": "https://www.linkedin.com/feed?contentTrackingId=XpFhCPTLRxynIwOSMxZotg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product",
     "location": "Perundurai, Tamil Nadu, India",
-    "submittedLocation": "Perundurai, Tamil Nadu, India",
     "geo": {
       "lat": 11.2539029,
-      "label": "Perundurai, Tamil Nadu, India",
-      "lng": 77.6288316
-    },
-    "search": {
-      "country": "India",
-      "city": "Perundurai",
-      "state": "Tamil Nadu"
+      "lng": 77.6288316,
+      "label": "Perundurai, Tamil Nadu, India"
     }
   },
   {
@@ -1863,18 +1072,11 @@
     "name": "Shreya Thakur",
     "company": "Albertsons",
     "title": "Tech Lead Data Engg and Analytics",
-    "linkedin": "https://www.linkedin.com/in/shreya-thakur-18821a47?trk=people-guest_people_search-card",
     "location": "Pleasanton, California, United States",
-    "submittedLocation": "Pleasanton, California, United States",
     "geo": {
       "lat": 37.6624312,
-      "label": "Pleasanton, California, United States",
-      "lng": -121.8746789
-    },
-    "search": {
-      "country": "United States",
-      "city": "Pleasanton",
-      "state": "California"
+      "lng": -121.8746789,
+      "label": "Pleasanton, California, United States"
     }
   },
   {
@@ -1882,78 +1084,43 @@
     "name": "Rajesh Aravapalli",
     "company": "NA",
     "title": "SAP Integration Manager",
-    "linkedin": "https://www.linkedin.com/in/rajesh-a-48136b215/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 116,
     "name": "Perumal Rajendran",
     "company": "Morgan Stanley",
     "title": "Vice President, Senior Solution Architect",
-    "linkedin": "https://www.linkedin.com/in/perumal-rajendran-38757239/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 117,
     "name": "Yadav N Murthy",
     "company": "Qualcomm",
     "title": "Software Engineer",
-    "linkedin": "www.linkedin.com/in/yadav-n-murthy",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 118,
     "name": "Alok Raj",
     "company": "Dell Technologies",
     "title": "Senior Advisor",
-    "linkedin": "https://www.linkedin.com/in/rajalokrice/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 119,
     "name": "Helnaz Soltani",
     "company": "Lucid Motors",
     "title": "Staff Machine Learning Engineer",
-    "linkedin": "https://www.linkedin.com/in/helnazsoltani",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -1961,18 +1128,11 @@
     "name": "Rohit Bansal",
     "company": "ABC",
     "title": "Lead Data Analytics",
-    "linkedin": "donthave",
     "location": "Singapore",
-    "submittedLocation": "Singapore",
     "geo": {
       "lat": 1.357107,
-      "label": "Singapore",
-      "lng": 103.8194992
-    },
-    "search": {
-      "country": null,
-      "city": "Singapore",
-      "state": null
+      "lng": 103.8194992,
+      "label": "Singapore"
     }
   },
   {
@@ -1980,78 +1140,43 @@
     "name": "Shameem Ahmed",
     "company": "Private",
     "title": "Consultant",
-    "linkedin": "https://www.linkedin.com/in/shameem-ahmed-b2159471",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 122,
     "name": "Ranjith Menon",
     "company": "Ecolab",
     "title": "Technical Lead",
-    "linkedin": "linkedin.com/in/ranjith-r-menon",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 123,
     "name": "Prashant Wani",
     "company": "CVS Health",
     "title": "Architect",
-    "linkedin": "www.linkedin.com/in/prashant-wani",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 124,
     "name": "Stallin D Selwyn",
     "company": "Liberty Software",
     "title": "Software Architect",
-    "linkedin": "https://www.linkedin.com/in/stallindinakaran/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 125,
     "name": "Vijay Gopal Varadarajan",
     "company": "HomeServe",
     "title": "Senior Scrum Master",
-    "linkedin": "https://www.linkedin.com/in/vijayvgopal",
     "location": "Leicester, England, United Kingdom",
-    "submittedLocation": "Leicester, England, United Kingdom",
     "geo": {
       "lat": 52.6362,
-      "label": "Leicester, England, United Kingdom",
-      "lng": -1.1331969
-    },
-    "search": {
-      "country": "United Kingdom",
-      "city": "Leicester",
-      "state": "England"
+      "lng": -1.1331969,
+      "label": "Leicester, England, United Kingdom"
     }
   },
   {
@@ -2059,78 +1184,43 @@
     "name": "Vikash Kumar Gupta",
     "company": "First Horizon Bank",
     "title": "Pega Tech Solution Architect",
-    "linkedin": "https://www.linkedin.com/in/vikash-gupta-48722326/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 127,
     "name": "Kultida Hackstein",
     "company": "Lucidchart",
     "title": "Senior marketing manager",
-    "linkedin": "https://www.linkedin.com/in/kultidahackstein/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 128,
     "name": "Vismaya Anand Bolbandi",
     "company": "SAP",
     "title": "AI/ML Scientist",
-    "linkedin": "https://www.linkedin.com/in/vismayabanand/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 129,
     "name": "Bensy Alexander Daniel",
     "company": "Oil&Gas Company",
     "title": "Security Specialist",
-    "linkedin": "https://www.linkedin.com/in/bensy-alexander-b2b46a8/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 130,
     "name": "Vamsi Krishna k",
     "company": "I",
     "title": "Sm",
-    "linkedin": "I",
     "location": "Salem, Tamil Nadu, India",
-    "submittedLocation": "Salem, Tamil Nadu, India",
     "geo": {
       "lat": 11.6469616,
-      "label": "Salem, Tamil Nadu, India",
-      "lng": 78.2106958
-    },
-    "search": {
-      "country": "India",
-      "city": "Salem",
-      "state": "Tamil Nadu"
+      "lng": 78.2106958,
+      "label": "Salem, Tamil Nadu, India"
     }
   },
   {
@@ -2138,33 +1228,19 @@
     "name": "Srika",
     "company": "Visa Inc",
     "title": "Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/sri-chaitra-kareddy?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 132,
     "name": "ESHWAR KRISHNA CHIGURUPATI",
     "company": "Capital One",
     "title": "Data Analyst",
-    "linkedin": "https://www.linkedin.com/in/eshwarchigurupati",
     "location": "Fairfax, Virginia, United States",
-    "submittedLocation": "Fairfax, Virginia, United States",
     "geo": {
       "lat": 38.8462236,
-      "label": "Fairfax, Virginia, United States",
-      "lng": -77.3063733
-    },
-    "search": {
-      "country": "United States",
-      "city": "Fairfax",
-      "state": "Virginia"
+      "lng": -77.3063733,
+      "label": "Fairfax, Virginia, United States"
     }
   },
   {
@@ -2172,18 +1248,11 @@
     "name": "ravi vinayak",
     "company": "capital one",
     "title": "director",
-    "linkedin": "ravi vinayak",
     "location": "Henrico, Virginia, United States",
-    "submittedLocation": "Henrico, Virginia, United States",
     "geo": {
       "lat": 37.5131191,
-      "label": "Henrico, Virginia, United States",
-      "lng": -77.3465081
-    },
-    "search": {
-      "country": "United States",
-      "city": "Henrico",
-      "state": "Virginia"
+      "lng": -77.3465081,
+      "label": "Henrico, Virginia, United States"
     }
   },
   {
@@ -2191,18 +1260,11 @@
     "name": "Harry Taluja",
     "company": "Toga Technologies",
     "title": "CTO",
-    "linkedin": "https://www.linkedin.com/in/harry-taluja/",
     "location": "New York, New York, United States",
-    "submittedLocation": "New York, New York, United States",
     "geo": {
       "lat": 40.7127281,
-      "label": "New York, New York, United States",
-      "lng": -74.0060152
-    },
-    "search": {
-      "country": "United States",
-      "city": "New York",
-      "state": "New York"
+      "lng": -74.0060152,
+      "label": "New York, New York, United States"
     }
   },
   {
@@ -2210,33 +1272,19 @@
     "name": "Ganesh Pradhan",
     "company": "Digitalocean",
     "title": "Manager, AI Engineering",
-    "linkedin": "https://www.linkedin.com/in/ganesh-pradhan-18b77384",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 136,
     "name": "SUDEEP KUMAR",
     "company": "Salesforce",
     "title": "Principal Engineer",
-    "linkedin": "https://www.linkedin.com/in/sudkn/",
     "location": "United States",
-    "submittedLocation": "United States",
     "geo": {
       "lat": 39.7837304,
-      "label": "United States",
-      "lng": -100.445882
-    },
-    "search": {
-      "country": null,
-      "city": "United States",
-      "state": null
+      "lng": -100.445882,
+      "label": "United States"
     }
   },
   {
@@ -2244,48 +1292,27 @@
     "name": "Kholofelo",
     "company": "Moraine",
     "title": "iOS developer",
-    "linkedin": "www.linkedin.com/in/kholofelo-makalancheche-a2280546",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 138,
     "name": "Naren Dayanathan",
     "company": "Tata Consultancy Services Ltd",
     "title": "Engineering Manager",
-    "linkedin": "www.linkedin.com/in/naren-dayanathan",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 139,
     "name": "Akanksha Bhardwaj",
     "company": "NA",
     "title": "NA",
-    "linkedin": "NA",
     "location": "Gurgaon, Haryana, India",
-    "submittedLocation": "Gurgaon, Haryana, India",
     "geo": {
       "lat": 28.4646148,
-      "label": "Gurgaon, Haryana, India",
-      "lng": 77.0299194
-    },
-    "search": {
-      "country": "India",
-      "city": "Gurgaon",
-      "state": "Haryana"
+      "lng": 77.0299194,
+      "label": "Gurgaon, Haryana, India"
     }
   },
   {
@@ -2293,138 +1320,75 @@
     "name": "Sankar Ganesan",
     "company": "AT&T",
     "title": "Technology Management",
-    "linkedin": "www.linkedin.com/in/sankar-ganesan",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 141,
     "name": "Rahul Sridharan",
     "company": "SquareTrade",
     "title": "Supply chain strategy & operations",
-    "linkedin": "https://www.linkedin.com/in/rahulsridharan89/",
     "location": "Greater Seattle Area",
-    "submittedLocation": "Greater Seattle Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Greater Seattle Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 142,
     "name": "Pankaj Gupta",
     "company": "Cigna",
     "title": "Senior Principal Engineer",
-    "linkedin": "https://www.linkedin.com/in/link2pankajgupta",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 143,
     "name": "Sri Lakshmi Medavarapu",
     "company": "TIAA",
     "title": "Sr. Lead Analyst",
-    "linkedin": "https://www.linkedin.com/in/sri-lakshmi-medavarapu/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 144,
     "name": "Sai Sushank",
     "company": "BOFA",
     "title": "AIML Engineer",
-    "linkedin": "www.linkedin.com/in/saim234",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 145,
     "name": "Neha Jain",
     "company": "Cigna",
     "title": "Senior Architecture Advisor",
-    "linkedin": "https://www.linkedin.com/in/neha-jain-ea?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "New York City Metropolitan Area",
-    "submittedLocation": "New York City Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "New York City Metropolitan Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 146,
     "name": "Swagata Dasgupta",
     "company": "H&R Block Canada Ltd.",
     "title": "Technical Lead",
-    "linkedin": "https://www.linkedin.com/in/swagata-dasgupta-514164147",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 147,
     "name": "Sanjeeva Kumar Yedavalli",
     "company": "Meritore Technologies",
     "title": "Senior Test Automation Engineer",
-    "linkedin": "https://www.linkedin.com/in/sanjeev-y-88999a12/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 148,
     "name": "Jayasri Appana",
     "company": "PayPal",
     "title": "Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/appana-jayasri/",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -2432,153 +1396,83 @@
     "name": "Balaviknesh Nagamanickam",
     "company": "Fortinet",
     "title": "Release QA engineer",
-    "linkedin": "https://www.linkedin.com/in/balaviknesh-nagamanickam-7b724493",
     "location": "Greater Vancouver Metropolitan Area",
-    "submittedLocation": "Greater Vancouver Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "Greater Vancouver Metropolitan Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 150,
     "name": "Geetha Santosh",
     "company": "Thoughtworks Technologies",
     "title": "Data Delivery Director",
-    "linkedin": "https://www.linkedin.com/in/geetha-d-17320a103/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 151,
     "name": "Vrunda Trivedi",
     "company": "Stanford University",
     "title": "Postdoctoral Fellow",
-    "linkedin": "https://www.linkedin.com/in/vrunda-trivedi-phd-7b996b112",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 152,
     "name": "Sree P",
     "company": "BCS",
     "title": "Fin Ops lead",
-    "linkedin": "https://www.linkedin.com/in/sreeputturi",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 153,
     "name": "Venkat Kishore Kumar Kanchi",
     "company": "InfosysLtd",
     "title": "Project Manager",
-    "linkedin": "https://www.linkedin.com/in/venkat-kishore-kumar-kanchi",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 154,
     "name": "Jayanta Purkayastha",
     "company": "None",
     "title": "Data Architect",
-    "linkedin": "https://www.linkedin.com/in/jay-purkayastha-2a879/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 155,
     "name": "Ruchira Shehan Jayasinghe",
     "company": "IFS",
     "title": "Lead Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/ruchira-jayasinghe/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 156,
     "name": "Nikhil Burugu",
     "company": "Yahoo",
     "title": "Sr Network and Security Engineer",
-    "linkedin": "www.linkedin.com/in/nikhil-burugu",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 157,
     "name": "Ramya Kalyanaraman",
     "company": "Globe Life",
     "title": "Insights Architect, Enterprise Strategy",
-    "linkedin": "https://www.linkedin.com/in/ramyakalyan",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 158,
     "name": "Naveen Chokkalingam",
     "company": "Penguin AI",
     "title": "Product Manager",
-    "linkedin": "https://www.linkedin.com/in/naveen-chokkalingam-76622a366/",
     "location": "Hyderabad, Telangana, India",
-    "submittedLocation": "Hyderabad, Telangana, India",
     "geo": {
       "lat": 17.360589,
-      "label": "Hyderabad, Telangana, India",
-      "lng": 78.4740613
-    },
-    "search": {
-      "country": "India",
-      "city": "Hyderabad",
-      "state": "Telangana"
+      "lng": 78.4740613,
+      "label": "Hyderabad, Telangana, India"
     }
   },
   {
@@ -2586,108 +1480,59 @@
     "name": "Balasubramanian Thiagarajan",
     "company": "Cogentsoft Systems",
     "title": "Senior Data Scientist",
-    "linkedin": "https://www.linkedin.com/in/bala95",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 160,
     "name": "Aditya Ghadigaonkar",
     "company": "Coca Cola Southwest Beverages",
     "title": "Jr. Business Analyst",
-    "linkedin": "https://www.linkedin.com/in/aditya-ghadigaonkar-85b89b150/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 161,
     "name": "Rangarajan Kachii Kadambi",
     "company": "Siemens Healthineers",
     "title": "Business Intelligence Analyst",
-    "linkedin": "https://www.linkedin.com/in/rangarajankk/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 162,
     "name": "Shrima Karthik",
     "company": "PWC",
     "title": "Delivery Lead Manager",
-    "linkedin": "https://www.linkedin.com/in/shrimakarthik?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 163,
     "name": "Prasad Gudipaty",
     "company": "Dimension Consulting",
     "title": "Chief Delivery Officer",
-    "linkedin": "https://www.linkedin.com/in/prasad-gudipaty/",
     "location": "New York City Metropolitan Area",
-    "submittedLocation": "New York City Metropolitan Area",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": "New York City Metropolitan Area",
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 164,
     "name": "Dipika Dharwal",
     "company": "TCS",
     "title": "RPA Technical Lead",
-    "linkedin": "https://www.linkedin.com/in/dipika-dharwal-a1b990a3/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 165,
     "name": "Nimesh Yadav",
     "company": "Bosch",
     "title": "Sr. Manager - IT Enterprise Applications",
-    "linkedin": "NA",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -2695,18 +1540,11 @@
     "name": "Anjana Valsan",
     "company": "Microsoft",
     "title": "Senior Product Manager",
-    "linkedin": "https://www.linkedin.com/in/anjanavalsan/",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -2714,33 +1552,19 @@
     "name": "Rupesh Varma",
     "company": "LeadGen",
     "title": "CTO",
-    "linkedin": "https://www.linkedin.com/in/rupesh-varma02",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 168,
     "name": "Balaji Gopalakrishnan",
     "company": "Harvey Nash",
     "title": "Senior Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/balajigopalakrishnan-profile/",
     "location": "Tracy, California, United States",
-    "submittedLocation": "Tracy, California, United States",
     "geo": {
       "lat": 37.7385507,
-      "label": "Tracy, California, United States",
-      "lng": -121.420139
-    },
-    "search": {
-      "country": "United States",
-      "city": "Tracy",
-      "state": "California"
+      "lng": -121.420139,
+      "label": "Tracy, California, United States"
     }
   },
   {
@@ -2748,18 +1572,11 @@
     "name": "Shashank",
     "company": "Auro Pharma INC",
     "title": "Associate - Commercial Operations",
-    "linkedin": "www.linkedin.com/in/shashankneela",
     "location": "Greater Toronto Area, Canada",
-    "submittedLocation": "Greater Toronto Area, Canada",
     "geo": {
       "lat": 43.9019833,
-      "label": "Greater Toronto Area, Canada",
-      "lng": -79.268313
-    },
-    "search": {
-      "country": "Canada",
-      "city": "Greater Toronto Area",
-      "state": null
+      "lng": -79.268313,
+      "label": "Greater Toronto Area, Canada"
     }
   },
   {
@@ -2767,63 +1584,35 @@
     "name": "Uma Adi",
     "company": "HCLTech",
     "title": "Product Manager",
-    "linkedin": "https://www.linkedin.com/in/uma-adi-3021ba22/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 171,
     "name": "Veera Venkata Kartik Gurram",
     "company": "Reltio",
     "title": "Senior Customer Success Manager",
-    "linkedin": "https://www.linkedin.com/in/kartikgurram/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 172,
     "name": "Arshiya Singh",
     "company": "N/A",
     "title": "Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/arshiyasingh",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 173,
     "name": "Raj K",
     "company": "Oracle",
     "title": "Architect",
-    "linkedin": "https://hello.com",
     "location": "United States",
-    "submittedLocation": "United States",
     "geo": {
       "lat": 39.7837304,
-      "label": "United States",
-      "lng": -100.445882
-    },
-    "search": {
-      "country": null,
-      "city": "United States",
-      "state": null
+      "lng": -100.445882,
+      "label": "United States"
     }
   },
   {
@@ -2831,18 +1620,11 @@
     "name": "Gangadher Ade",
     "company": "N/A",
     "title": "Senior Tech lead",
-    "linkedin": "N/A",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -2850,18 +1632,11 @@
     "name": "Amol Kanitkar",
     "company": "Transunion",
     "title": "Sr. Director",
-    "linkedin": "https://www.linkedin.com/in/amolkanitkar/",
     "location": "Los Angeles Metropolitan Area",
-    "submittedLocation": "Los Angeles Metropolitan Area",
     "geo": {
       "lat": -11.9602676,
-      "label": "Los Angeles Metropolitan Area",
-      "lng": -77.0330491
-    },
-    "search": {
-      "country": null,
-      "city": "Los Angeles Metropolitan Area",
-      "state": null
+      "lng": -77.0330491,
+      "label": "Los Angeles Metropolitan Area"
     }
   },
   {
@@ -2869,33 +1644,19 @@
     "name": "Anushree Gupta",
     "company": "Walmart Inc.",
     "title": "Staff Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/anushreegupta-93",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 177,
     "name": "Alec",
     "company": "Workday",
     "title": "Data Quality Engineer",
-    "linkedin": "https://www.linkedin.com/in/alec-chen-745368195/",
     "location": "American Fork, Utah, United States",
-    "submittedLocation": "American Fork, Utah, United States",
     "geo": {
       "lat": 40.3768064,
-      "label": "American Fork, Utah, United States",
-      "lng": -111.7959146
-    },
-    "search": {
-      "country": "United States",
-      "city": "American Fork",
-      "state": "Utah"
+      "lng": -111.7959146,
+      "label": "American Fork, Utah, United States"
     }
   },
   {
@@ -2903,18 +1664,11 @@
     "name": "Varshi Gupta",
     "company": "Canonical",
     "title": "Engineering Director",
-    "linkedin": "https://www.linkedin.com/in/varshigupta",
     "location": "Brampton, Ontario, Canada",
-    "submittedLocation": "Brampton, Ontario, Canada",
     "geo": {
       "lat": 43.685832,
-      "label": "Brampton, Ontario, Canada",
-      "lng": -79.7599366
-    },
-    "search": {
-      "country": "Canada",
-      "city": "Brampton",
-      "state": "Ontario"
+      "lng": -79.7599366,
+      "label": "Brampton, Ontario, Canada"
     }
   },
   {
@@ -2922,33 +1676,19 @@
     "name": "Neha Chau",
     "company": "Workday",
     "title": "Sr. QA Manager",
-    "linkedin": "https://www.linkedin.com/in/neha-chau",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 180,
     "name": "sabhya gupta",
     "company": "Workday",
     "title": "Software Developer",
-    "linkedin": "linkedin.com/in/guptasabhya",
     "location": "Sunnyvale, California, United States",
-    "submittedLocation": "Sunnyvale, California, United States",
     "geo": {
       "lat": 37.3688301,
-      "label": "Sunnyvale, California, United States",
-      "lng": -122.036349
-    },
-    "search": {
-      "country": "United States",
-      "city": "Sunnyvale",
-      "state": "California"
+      "lng": -122.036349,
+      "label": "Sunnyvale, California, United States"
     }
   },
   {
@@ -2956,48 +1696,27 @@
     "name": "Ramdharma Reddy Kalva",
     "company": "SteerBridge Strategies, LLC",
     "title": "Senior Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/ramdharma-reddy-kalva-4963a610/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 182,
     "name": "Richard Chau",
     "company": "Workday",
     "title": "Senior Product Manager",
-    "linkedin": "www.linkedin.com/in/richard-chau-771b273",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 183,
     "name": "JONATHAN",
     "company": "MFS",
     "title": "VP SOFTWARE ENGINEERING",
-    "linkedin": "https://www.linkedin.com/in/jonathan-d-silber",
     "location": "Edgware, England, United Kingdom",
-    "submittedLocation": "Edgware, England, United Kingdom",
     "geo": {
       "lat": 51.6136623,
-      "label": "Edgware, England, United Kingdom",
-      "lng": -0.2749555
-    },
-    "search": {
-      "country": "United Kingdom",
-      "city": "Edgware",
-      "state": "England"
+      "lng": -0.2749555,
+      "label": "Edgware, England, United Kingdom"
     }
   },
   {
@@ -3005,33 +1724,19 @@
     "name": "Umar Farook Jalaludeen",
     "company": "Lowe's",
     "title": "Lead Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/jumarfarook/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 185,
     "name": "Naveen",
     "company": "LMI",
     "title": "Senior Program Manager",
-    "linkedin": "",
     "location": "Delta, British Columbia, Canada",
-    "submittedLocation": "Delta, British Columbia, Canada",
     "geo": {
       "lat": 49.0846258,
-      "label": "Delta, British Columbia, Canada",
-      "lng": -123.057938
-    },
-    "search": {
-      "country": "Canada",
-      "city": "Delta",
-      "state": "British Columbia"
+      "lng": -123.057938,
+      "label": "Delta, British Columbia, Canada"
     }
   },
   {
@@ -3039,18 +1744,11 @@
     "name": "Sunil Patil",
     "company": "Oracle",
     "title": "Sr Eng Manager",
-    "linkedin": "https://www.linkedin.com/in/SunilEngLeader/",
     "location": "Apex, North Carolina, United States",
-    "submittedLocation": "Apex, North Carolina, United States",
     "geo": {
       "lat": 35.7325352,
-      "label": "Apex, North Carolina, United States",
-      "lng": -78.8505516
-    },
-    "search": {
-      "country": "United States",
-      "city": "Apex",
-      "state": "North Carolina"
+      "lng": -78.8505516,
+      "label": "Apex, North Carolina, United States"
     }
   },
   {
@@ -3058,33 +1756,19 @@
     "name": "Carlos Guadarrama-Trejo",
     "company": "TraceGains",
     "title": "Data Migration Specialist",
-    "linkedin": "https://www.linkedin.com/in/carlos-g-trejo/",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 188,
     "name": "Sarthak Agrawal",
     "company": "NA",
     "title": "NA",
-    "linkedin": "https://www.linkedin.com/in/sarthakagrawal76/",
     "location": "Noida, Uttar Pradesh, India",
-    "submittedLocation": "Noida, Uttar Pradesh, India",
     "geo": {
       "lat": 28.5706333,
-      "label": "Noida, Uttar Pradesh, India",
-      "lng": 77.3272147
-    },
-    "search": {
-      "country": "India",
-      "city": "Noida",
-      "state": "Uttar Pradesh"
+      "lng": 77.3272147,
+      "label": "Noida, Uttar Pradesh, India"
     }
   },
   {
@@ -3092,18 +1776,11 @@
     "name": "Vivek Rajendran",
     "company": "Zscaler",
     "title": "Principal Engineer",
-    "linkedin": "https://www.linkedin.com/in/vivekrm/",
     "location": "Bengaluru, Karnataka, India",
-    "submittedLocation": "Bengaluru, Karnataka, India",
     "geo": {
       "lat": 12.9767936,
-      "label": "Bengaluru, Karnataka, India",
-      "lng": 77.590082
-    },
-    "search": {
-      "country": "India",
-      "city": "Bengaluru",
-      "state": "Karnataka"
+      "lng": 77.590082,
+      "label": "Bengaluru, Karnataka, India"
     }
   },
   {
@@ -3111,48 +1788,27 @@
     "name": "Kiruthika Jithendra",
     "company": "Otsuka Pharma Inc",
     "title": "Data Engineer",
-    "linkedin": "LinkedIn/kiruthika",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 191,
     "name": "Mahadevan Sangili",
     "company": "Cummins",
     "title": "IT Architect",
-    "linkedin": "Mahadevan Sangili",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 192,
     "name": "Sonali Gupta",
     "company": "Zus Health",
     "title": "Staff Software Engineer",
-    "linkedin": "https://www.linkedin.com/in/gupta-sonali/",
     "location": "Boston, Massachusetts, United States",
-    "submittedLocation": "Boston, Massachusetts, United States",
     "geo": {
       "lat": 42.3588336,
-      "label": "Boston, Massachusetts, United States",
-      "lng": -71.0578303
-    },
-    "search": {
-      "country": "United States",
-      "city": "Boston",
-      "state": "Massachusetts"
+      "lng": -71.0578303,
+      "label": "Boston, Massachusetts, United States"
     }
   },
   {
@@ -3160,18 +1816,11 @@
     "name": "Suhaas Kodagali",
     "company": "Skyhigh Security",
     "title": "Director, Product Management",
-    "linkedin": "https://www.linkedin.com/in/suhaaskodagali/",
     "location": "San Jose, California, United States",
-    "submittedLocation": "San Jose, California, United States",
     "geo": {
       "lat": 37.3361663,
-      "label": "San Jose, California, United States",
-      "lng": -121.890591
-    },
-    "search": {
-      "country": "United States",
-      "city": "San Jose",
-      "state": "California"
+      "lng": -121.890591,
+      "label": "San Jose, California, United States"
     }
   },
   {
@@ -3179,18 +1828,11 @@
     "name": "Monica Jain",
     "company": "Johnson & Johnson Innovative Medicine",
     "title": "Director, R&D Data Science",
-    "linkedin": "https://www.linkedin.com/in/monica-jain/",
     "location": "Ringoes, New Jersey, United States",
-    "submittedLocation": "Ringoes, New Jersey, United States",
     "geo": {
       "lat": 40.4324345,
-      "label": "Ringoes, New Jersey, United States",
-      "lng": -74.8764938
-    },
-    "search": {
-      "country": "United States",
-      "city": "Ringoes",
-      "state": "New Jersey"
+      "lng": -74.8764938,
+      "label": "Ringoes, New Jersey, United States"
     }
   },
   {
@@ -3198,33 +1840,19 @@
     "name": "Srikanth Vadanaparthi",
     "company": "MediaTek USA",
     "title": "Principal Engineer",
-    "linkedin": "www.linkedin.com/in/srikanth-vadanaparthi-76748814",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   },
   {
     "id": 196,
     "name": "Hemalatha Ranganath",
     "company": "Poway schools",
     "title": "Teacher",
-    "linkedin": "Na",
     "location": "San Francisco Bay Area",
-    "submittedLocation": "San Francisco Bay Area",
     "geo": {
       "lat": 37.7884969,
-      "label": "San Francisco Bay Area",
-      "lng": -122.3558473
-    },
-    "search": {
-      "country": null,
-      "city": "San Francisco Bay Area",
-      "state": null
+      "lng": -122.3558473,
+      "label": "San Francisco Bay Area"
     }
   },
   {
@@ -3232,14 +1860,7 @@
     "name": "Priyanka Deshmukh",
     "company": "Independent – Career Break (Formerly Macquarie Group)",
     "title": "Engineering Manager / Aspiring AI Solutions Architect",
-    "linkedin": "https://www.linkedin.com/in/priyanka-deshmukh",
     "location": "Location not publicly available",
-    "submittedLocation": "Location not publicly available",
-    "geo": null,
-    "search": {
-      "country": null,
-      "city": null,
-      "state": null
-    }
+    "geo": null
   }
 ]
